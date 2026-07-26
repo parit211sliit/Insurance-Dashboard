@@ -91,7 +91,7 @@ The dashboard was built using an insurance dataset containing information such a
 
 ## 📷 Dashboard Preview
 
-> Add screenshots of your dashboard here.
+images/image1.PNG
 
 Example:
 
